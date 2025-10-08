@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Women Safety Companion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+  </head>
+  <body class="bg-gray-100 font-sans">
+    <!-- 🌟 Navbar -->
+    <nav
+      class="bg-pink-600 text-white px-6 py-4 flex justify-between items-center shadow-md"
+    >
+      <h1 class="lg:text-2xl text-xl font-bold">Women Safety Companion</h1>
+      <div class="space-x-3 flex">
+        <button
+          class="px-3 py-2 rounded-lg bg-white text-pink-600 font-semibold hover:bg-gray-100"
+        >
+          Login
+        </button>
+        <button
+          class="px-3 py-2 rounded-lg bg-white text-pink-600 font-semibold hover:bg-gray-100"
+        >
+          Register
+        </button>
+      </div>
+    </nav>
+
+    <!-- 🌟 Hero Section -->
+    <section
+      class="text-center py-16 bg-gradient-to-r from-pink-500 to-red-500 text-white"
+    >
+      <h2 class="text-4xl font-bold mb-4">Your Safety, Our Priority</h2>
+      <p class="text-lg mb-6">
+        Instant SOS alerts, safe routes, fake calls, and guardian tracking – all
+        in one app
+      </p>
+      <button
+        class="bg-white text-pink-600 px-6 py-3 rounded-full font-semibold shadow-lg hover:bg-gray-100"
+      >
+        Get Started
+      </button>
+    </section>
+
+    <!-- 🌟 Features Section -->
+    <section
+      class="py-16 px-6 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10"
+    >
+      <!-- SOS Button -->
+      <div
+        id="card-sos"
+        class="bg-white rounded-2xl shadow-md p-6 text-center hover:shadow-xl transition"
+      >
+        <i class="bx bx-bell text-5xl text-pink-600"></i>
+        <h3 class="text-xl font-bold mt-4">One-Tap SOS</h3>
+        <p class="text-gray-600 mt-2">
+          Send instant emergency alerts with live location.
+        </p>
+      </div>
+
+      <!-- Safe Route Finder -->
+      <div
+        id="card-route"
+        class="bg-white rounded-2xl shadow-md p-6 text-center hover:shadow-xl transition"
+      >
+        <i class="bx bx-map text-5xl text-pink-600"></i>
+        <h3 class="text-xl font-bold mt-4">Safe Route Finder</h3>
+        <p class="text-gray-600 mt-2">
+          Get safest paths using smart mapping & location services.
+        </p>
+      </div>
+
+      <!-- Fake Call Generator -->
+      <div
+        id="card-fake"
+        class="bg-white rounded-2xl shadow-md p-6 text-center hover:shadow-xl transition"
+      >
+        <i class="bx bx-phone-call text-5xl text-pink-600"></i>
+        <h3 class="text-xl font-bold mt-4">Fake Call</h3>
+        <p class="text-gray-600 mt-2">
+          Generate fake incoming calls in unsafe situations.
+        </p>
+      </div>
+
+      <!-- Crowd Alert -->
+      <div
+        id="card-crowd"
+        class="bg-white rounded-2xl shadow-md p-6 text-center hover:shadow-xl transition"
+      >
+        <i class="bx bx-group text-5xl text-pink-600"></i>
+        <h3 class="text-xl font-bold mt-4">Crowd Alert</h3>
+        <p class="text-gray-600 mt-2">
+          Alert nearby registered users instantly for help.
+        </p>
+      </div>
+
+      <!-- Guardian Dashboard -->
+      <div
+        id="card-guardian"
+        class="bg-white rounded-2xl shadow-md p-6 text-center hover:shadow-xl transition"
+      >
+        <i class="bx bx-shield text-5xl text-pink-600"></i>
+        <h3 class="text-xl font-bold mt-4">Guardian Dashboard</h3>
+        <p class="text-gray-600 mt-2">
+          Let your guardians track live location and safety status.
+        </p>
+      </div>
+
+      <!-- User Login System -->
+      <div
+        id="card-police"
+        class="bg-white rounded-2xl shadow-md p-6 text-center hover:shadow-xl transition"
+      >
+        <i class="bx bx-buildings text-5xl text-pink-600"></i>
+        <h3 class="text-xl font-bold mt-4">Police Assistance</h3>
+        <p class="text-gray-600 mt-2">
+          Connect directly with nearest police stations for quick help.
+        </p>
+      </div>
+    </section> 
+
+    <!-- 🌟 Footer -->
+    <footer class="bg-gray-900 text-gray-300 text-center py-6 mt-10">
+      <p>© 2025 Women Safety Companion | Made with ❤️</p>
+    </footer>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="sandbox:/mnt/data/safeguard-app.js"></script>
+    <script
+      async
+      defer
+      src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap"
+    ></script>
+    <script src="safeguard-app.js"></script>
+  </body>
+</html>
